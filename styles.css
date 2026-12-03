@@ -4,6 +4,10 @@
    deep premium dark sections, gold reserved for ratings, restrained motion.
    ========================================================================== */
 
+/* Self-hosted fonts (no connection to Google servers — DSGVO) */
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/inter-latin-var.woff2) format('woff2')}
+@font-face{font-family:'DM Serif Display';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/dm-serif-display-400-latin.woff2) format('woff2')}
+
 :root{
   --accent:#0F766E;
   --accent-hover:#0D9488;
@@ -441,6 +445,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
   font-weight:700;font-size:1.15rem;
   color:var(--accent);white-space:nowrap;
 }
+.pricing-price.on-request{font-family:var(--font-main);font-size:.85rem;font-weight:600;color:var(--accent)}
 .pricing-price small{font-size:.7rem;font-weight:500;opacity:.7;margin-left:2px}
 
 .pricing-tax-note{
@@ -527,20 +532,6 @@ button[type=submit]:disabled{opacity:.6;cursor:default;transform:none}
 .small{text-align:center;color:rgba(255,255,255,.5);font-size:.85rem;line-height:1.6}
 .small a{color:var(--accent-hover)}
 
-.estimate-container{
-  background:rgba(255,255,255,.05);
-  border:1px solid rgba(255,255,255,.12);
-  border-radius:var(--radius-lg);
-  padding:22px;margin:16px 0;text-align:center;
-}
-.estimate-container h3{
-  margin:0 0 4px;color:var(--accent-hover);
-  font-family:var(--font-fancy);font-size:1rem;font-weight:400;
-}
-.estimate-container #price-estimate{
-  font-size:2.2rem;font-weight:700;color:#fff;margin:6px 0;
-}
-.estimate-container small{color:rgba(255,255,255,.5);font-size:.8rem}
 
 /* === DAY SELECTOR === */
 .day-selector{display:grid;grid-template-columns:repeat(auto-fit,minmax(60px,1fr));gap:6px;margin-top:8px}
@@ -683,8 +674,6 @@ footer a:hover{color:#fff}
   .hero-actions .btn{padding:13px 26px;font-size:.88rem}
   .hero-trust{gap:8px 18px}
   .hero-trust li{font-size:.8rem}
-  .estimate-container #price-estimate{font-size:1.6rem}
-  .estimate-container{padding:16px}
   .section-title{font-size:clamp(1.5rem,5.5vw,1.9rem)}
   .section-sub{margin-bottom:28px;font-size:.87rem}
   .info-card{padding:26px 18px}

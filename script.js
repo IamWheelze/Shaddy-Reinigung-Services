@@ -93,70 +93,6 @@ document.querySelectorAll('.service-btn').forEach(btn=>{
 
 
 
-// Price Estimator
-const priceEstimateEl = document.getElementById('price-estimate');
-const serviceSelect = document.getElementById('service');
-const sizeSelect = document.getElementById('size');
-const extrasCheckboxes = document.querySelectorAll('input[name="Extras"]');
-
-const pricing = {
-    baseRates: {
-        'House Cleaning': 23,
-        'Office Cleaning': 27,
-        'Deep Cleaning': 23,
-        'One-Time Cleaning': 23,
-        'Regular Weekly': 22,
-        'Regular Bi-Weekly': 22,
-        'Move-In / Move-Out': 25,
-        'Window Cleaning': 25,
-        'Glass Cleaning': 25,
-        'Staircase Cleaning': 22,
-        'Nursing & Retirement Home': 25,
-        'Gym & Hall Cleaning': 23,
-        'School & Kindergarten': 25,
-        'Post-Construction': 25,
-        'Airbnb / Short‑Stay': 23,
-        'Carpet & Upholstery': 25,
-        'Pressure Washing': 25,
-    },
-    timeEstimates: {
-        studio: 2,
-        'two-rooms': 3,
-        'three-rooms': 4,
-        'four-plus': 5,
-        'office-small': 3,
-        'office-medium': 5,
-        'office-large': 8,
-    },
-    extras: {
-        'Inside Oven': 1,
-        'Inside Fridge': 0.5,
-        'Windows': 1.5,
-        'Balcony/Patio': 0.5,
-        'Ironing': 1,
-    }
-};
-
-function calculateAndDisplayEstimate() {
-    const service = serviceSelect.value;
-    const size = sizeSelect.value;
-    
-    let totalHours = pricing.timeEstimates[size] || 0;
-    const hourlyRate = pricing.baseRates[service] || 0;
-
-    extrasCheckboxes.forEach(checkbox => {
-        if (checkbox.checked) {
-            totalHours += pricing.extras[checkbox.value] || 0;
-        }
-    });
-
-    const totalPrice = totalHours * hourlyRate;
-    priceEstimateEl.textContent = `€${totalPrice.toFixed(2)}`;
-}
-
-serviceSelect.addEventListener('change', calculateAndDisplayEstimate);
-sizeSelect.addEventListener('change', calculateAndDisplayEstimate);
-extrasCheckboxes.forEach(checkbox => checkbox.addEventListener('change', calculateAndDisplayEstimate));
 
 
 // Form submission handler
@@ -210,7 +146,7 @@ const translations = {
     nav_home: 'Home',
     nav_services: 'Leistungen',
     nav_faq: 'FAQ',
-    nav_pricing: 'Preise',
+    nav_pricing: 'Angebot',
     nav_ourwork: 'Unsere Arbeit',
     nav_gallery: 'Galerie',
     nav_booking: 'Buchen',
@@ -314,8 +250,9 @@ const translations = {
     faq6_a: 'Ja, wir verfügen über eine vollständige Haftpflichtversicherung. Im unwahrscheinlichen Fall eines Schadens sind Sie vollständig abgesichert.',
 
     // Pricing
-    pricing_title: 'Unsere Preise',
-    pricing_subtitle: 'Transparente Preise für alle unsere Reinigungsleistungen',
+    pricing_title: 'Individuelles Angebot',
+    pricing_subtitle: 'Jedes Objekt ist anders – deshalb erstellen wir Ihnen ein kostenloses und unverbindliches Angebot, zugeschnitten auf Ihren Bedarf.',
+    pricing_on_request: 'Preis auf Anfrage',
     pricing_cat_residential: 'Privathaushalte',
     pricing_cat_commercial: 'Gewerbe & Einrichtungen',
     pricing_onetime: 'Einmalige Reinigung',
@@ -328,8 +265,8 @@ const translations = {
     pricing_nursing: 'Pflege- & Altenheime',
     pricing_gym: 'Fitness- & Hallenreinigung',
     pricing_school: 'Schule & Kindergarten',
-    pricing_tax_note: 'Alle Preise verstehen sich zzgl. 19% MwSt. Die MwSt. wird auf der Rechnung separat ausgewiesen.',
-    pricing_cta: 'Jetzt Angebot Anfragen',
+    pricing_tax_note: 'Senden Sie uns Ihre Anfrage – Sie erhalten innerhalb von 24 Stunden ein kostenloses, unverbindliches Angebot mit Endpreis inkl. gesetzlicher MwSt.',
+    pricing_cta: 'Kostenloses Angebot anfordern',
 
     // Gallery
     gallery_title: 'Sehen Sie den Unterschied',
@@ -367,7 +304,7 @@ const translations = {
     form_days: 'Wochentage (für wiederkehrende Reinigung)',
     form_extras: 'Extras',
     form_notes: 'Notizen / Besondere Wünsche',
-    form_submit: 'Buchungsanfrage Senden',
+    form_submit: 'Angebot anfordern',
     form_sending: 'Wird gesendet...',
     placeholder_name: 'Ihr Name',
     placeholder_email: 'max@example.com',
@@ -414,8 +351,6 @@ const translations = {
     form_error: 'Es gab ein Problem beim Absenden des Formulars. Bitte kontaktieren Sie uns direkt unter shaddyreinigung@gmail.com',
     privacy_consent: 'Ich habe die <a href="datenschutz.html" target="_blank">Datenschutzerklärung</a> zur Kenntnis genommen. Ich stimme zu, dass meine Angaben zur Kontaktaufnahme und für Rückfragen dauerhaft gespeichert werden.',
     form_disclaimer: 'Mit dem Absenden wird Ihre Buchungsanfrage direkt an uns gesendet. Wir kontaktieren Sie von <a href="mailto:shaddyreinigung@gmail.com">shaddyreinigung@gmail.com</a> innerhalb von 24 Stunden um Ihren Termin zu bestätigen.',
-    price_estimate: 'Geschätzter Preis:',
-    price_disclaimer: 'Dies ist eine Schätzung. Der endgültige Preis kann variieren.',
 
     // Contact
     contact_title: 'Kontakt',
@@ -428,7 +363,7 @@ const translations = {
     nav_home: 'Home',
     nav_services: 'Services',
     nav_faq: 'FAQ',
-    nav_pricing: 'Pricing',
+    nav_pricing: 'Get a Quote',
     nav_ourwork: 'Our Work',
     nav_gallery: 'Gallery',
     nav_booking: 'Book',
@@ -532,8 +467,9 @@ const translations = {
     faq6_a: 'Yes, we have comprehensive liability insurance. In the unlikely event of damage, you are fully covered.',
 
     // Pricing
-    pricing_title: 'Our Pricing',
-    pricing_subtitle: 'Transparent prices for all our cleaning services',
+    pricing_title: 'Personal Quote',
+    pricing_subtitle: 'Every property is different – that is why we prepare a free, no-obligation quote tailored to your needs.',
+    pricing_on_request: 'Price on request',
     pricing_cat_residential: 'Residential',
     pricing_cat_commercial: 'Commercial & Facilities',
     pricing_onetime: 'One-Time Cleaning',
@@ -546,8 +482,8 @@ const translations = {
     pricing_nursing: 'Nursing & Retirement Homes',
     pricing_gym: 'Gym & Hall Cleaning',
     pricing_school: 'School & Kindergarten',
-    pricing_tax_note: 'All prices are net prices, excluding 19% VAT. VAT will be shown separately on the invoice.',
-    pricing_cta: 'Request a Quote',
+    pricing_tax_note: 'Send us your request – within 24 hours you will receive a free, no-obligation quote with the final price including statutory VAT.',
+    pricing_cta: 'Request a Free Quote',
 
     // Gallery
     gallery_title: 'See The Difference',
@@ -585,7 +521,7 @@ const translations = {
     form_days: 'Weekdays (for recurring cleaning)',
     form_extras: 'Extras',
     form_notes: 'Notes / Special Requests',
-    form_submit: 'Submit Booking Request',
+    form_submit: 'Request a Quote',
     form_sending: 'Sending...',
     placeholder_name: 'Your Name',
     placeholder_email: 'you@example.com',
@@ -632,8 +568,6 @@ const translations = {
     form_error: 'There was a problem submitting your form. Please email us directly at shaddyreinigung@gmail.com',
     privacy_consent: 'I have read the <a href="datenschutz.html" target="_blank">Privacy Policy</a>. I agree that my details will be stored permanently for contact purposes and follow-up questions.',
     form_disclaimer: 'By submitting, your booking request will be sent to us directly. We\'ll contact you from <a href="mailto:shaddyreinigung@gmail.com">shaddyreinigung@gmail.com</a> within 24 hours to confirm your appointment.',
-    price_estimate: 'Estimated Price:',
-    price_disclaimer: 'This is an estimate. The final price may vary.',
 
     // Contact
     contact_title: 'Contact Us',
