@@ -146,7 +146,6 @@ const translations = {
     nav_home: 'Home',
     nav_services: 'Leistungen',
     nav_faq: 'FAQ',
-    nav_pricing: 'Angebot',
     nav_ourwork: 'Unsere Arbeit',
     nav_gallery: 'Galerie',
     nav_booking: 'Buchen',
@@ -250,23 +249,6 @@ const translations = {
     faq6_a: 'Ja, wir verfügen über eine vollständige Haftpflichtversicherung. Im unwahrscheinlichen Fall eines Schadens sind Sie vollständig abgesichert.',
 
     // Pricing
-    pricing_title: 'Individuelles Angebot',
-    pricing_subtitle: 'Jedes Objekt ist anders – deshalb erstellen wir Ihnen ein kostenloses und unverbindliches Angebot, zugeschnitten auf Ihren Bedarf.',
-    pricing_on_request: 'Preis auf Anfrage',
-    pricing_cat_residential: 'Privathaushalte',
-    pricing_cat_commercial: 'Gewerbe & Einrichtungen',
-    pricing_onetime: 'Einmalige Reinigung',
-    pricing_deep: 'Grundreinigung',
-    pricing_biweekly: 'Regelmäßig alle 2 Wochen',
-    pricing_weekly: 'Regelmäßig jede Woche',
-    pricing_glass: 'Glasreinigung',
-    pricing_steps: 'Treppenreinigung',
-    pricing_office: 'Büroreinigung',
-    pricing_nursing: 'Pflege- & Altenheime',
-    pricing_gym: 'Fitness- & Hallenreinigung',
-    pricing_school: 'Schule & Kindergarten',
-    pricing_tax_note: 'Senden Sie uns Ihre Anfrage – Sie erhalten innerhalb von 24 Stunden ein kostenloses, unverbindliches Angebot mit Endpreis inkl. gesetzlicher MwSt.',
-    pricing_cta: 'Kostenloses Angebot anfordern',
 
     // Gallery
     gallery_title: 'Sehen Sie den Unterschied',
@@ -363,7 +345,6 @@ const translations = {
     nav_home: 'Home',
     nav_services: 'Services',
     nav_faq: 'FAQ',
-    nav_pricing: 'Get a Quote',
     nav_ourwork: 'Our Work',
     nav_gallery: 'Gallery',
     nav_booking: 'Book',
@@ -467,23 +448,6 @@ const translations = {
     faq6_a: 'Yes, we have comprehensive liability insurance. In the unlikely event of damage, you are fully covered.',
 
     // Pricing
-    pricing_title: 'Personal Quote',
-    pricing_subtitle: 'Every property is different – that is why we prepare a free, no-obligation quote tailored to your needs.',
-    pricing_on_request: 'Price on request',
-    pricing_cat_residential: 'Residential',
-    pricing_cat_commercial: 'Commercial & Facilities',
-    pricing_onetime: 'One-Time Cleaning',
-    pricing_deep: 'Deep Cleaning',
-    pricing_biweekly: 'Regular Every 2 Weeks',
-    pricing_weekly: 'Regular Every Week',
-    pricing_glass: 'Glass Cleaning',
-    pricing_steps: 'Staircase Cleaning',
-    pricing_office: 'Office Cleaning',
-    pricing_nursing: 'Nursing & Retirement Homes',
-    pricing_gym: 'Gym & Hall Cleaning',
-    pricing_school: 'School & Kindergarten',
-    pricing_tax_note: 'Send us your request – within 24 hours you will receive a free, no-obligation quote with the final price including statutory VAT.',
-    pricing_cta: 'Request a Free Quote',
 
     // Gallery
     gallery_title: 'See The Difference',

@@ -406,66 +406,6 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .info-details{color:var(--text-light);line-height:1.9;font-size:.9rem}
 .info-note{font-size:.85rem;opacity:.72}
 
-/* === PRICING === */
-#pricing{background:var(--bg)}
-.pricing-grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
-  gap:20px;
-}
-@media(max-width:600px){.pricing-grid{grid-template-columns:1fr}}
-
-.pricing-category{
-  background:var(--bg-alt);
-  border:1px solid var(--border);
-  border-radius:var(--radius-lg);
-  overflow:hidden;
-  box-shadow:var(--shadow-sm);
-}
-.pricing-category-header{
-  display:flex;align-items:center;gap:12px;
-  padding:22px 24px 16px;
-  border-bottom:1px solid var(--border);
-}
-.pricing-category-icon{font-size:1.6rem}
-.pricing-category-header h3{
-  margin:0;font-size:1.15rem;
-  font-family:var(--font-fancy);font-weight:400;
-  color:var(--text);
-}
-.pricing-items{padding:4px 0}
-.pricing-row{
-  display:flex;align-items:center;justify-content:space-between;gap:12px;
-  padding:13px 24px;transition:background .2s;
-}
-.pricing-row:hover{background:var(--accent-light)}
-.pricing-row + .pricing-row{border-top:1px solid var(--border)}
-.pricing-service{font-weight:500;color:var(--text);font-size:.9rem}
-.pricing-price{
-  font-weight:700;font-size:1.15rem;
-  color:var(--accent);white-space:nowrap;
-}
-.pricing-price.on-request{font-family:var(--font-main);font-size:.85rem;font-weight:600;color:var(--accent)}
-.pricing-price small{font-size:.7rem;font-weight:500;opacity:.7;margin-left:2px}
-
-.pricing-tax-note{
-  text-align:center;margin-top:28px;
-  padding:24px;
-  background:var(--accent-light);
-  border:1px solid rgba(15,118,110,.25);
-  border-radius:var(--radius-lg);
-}
-.pricing-tax-note p{margin:0 0 16px;color:var(--text);font-weight:500;font-size:.9rem}
-.pricing-cta{
-  display:inline-block;
-  background:var(--accent);color:#fff;
-  text-decoration:none;
-  padding:13px 30px;border-radius:50px;
-  font-weight:700;font-size:.92rem;
-  transition:background .2s,transform .25s var(--ease);
-}
-.pricing-cta:hover{background:var(--accent-hover);transform:translateY(-2px)}
-
 /* === BOOKING === */
 #booking{background:var(--ink);color:#fff}
 #booking .section-title{color:#fff}
