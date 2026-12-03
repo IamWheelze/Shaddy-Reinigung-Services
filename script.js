@@ -31,7 +31,7 @@ navLinks.querySelectorAll('a').forEach(link => {
 // Scroll reveal system — a single, elegant fade+scale, staggered per group
 (function(){
   // Service cards and bento tiles get a soft scale-in; everything else fades up.
-  document.querySelectorAll('#services .service-card.reveal, .work-item.reveal').forEach(el => {
+  document.querySelectorAll('#services .service-card.reveal').forEach(el => {
     el.classList.remove('reveal');
     el.classList.add('reveal-scale');
   });
@@ -146,7 +146,6 @@ const translations = {
     nav_home: 'Home',
     nav_services: 'Leistungen',
     nav_faq: 'FAQ',
-    nav_ourwork: 'Unsere Arbeit',
     nav_gallery: 'Galerie',
     nav_booking: 'Buchen',
     nav_contact: 'Kontakt',
@@ -254,8 +253,6 @@ const translations = {
     gallery_title: 'Sehen Sie den Unterschied',
     gallery_subtitle: 'Echte Ergebnisse unserer professionellen Reinigung',
     // Our Work
-    ourwork_title: 'Unsere Arbeit',
-    ourwork_subtitle: 'Echte Ergebnisse von unseren Reinigungseinsätzen',
 
     gallery_title: 'Galerie',
     gallery_subtitle: 'Eindrücke unserer professionellen Reinigung',
@@ -335,7 +332,6 @@ const translations = {
     nav_home: 'Home',
     nav_services: 'Services',
     nav_faq: 'FAQ',
-    nav_ourwork: 'Our Work',
     nav_gallery: 'Gallery',
     nav_booking: 'Book',
     nav_contact: 'Contact',
@@ -443,8 +439,6 @@ const translations = {
     gallery_title: 'See The Difference',
     gallery_subtitle: 'Real results from our professional cleaning',
     // Our Work
-    ourwork_title: 'Our Work',
-    ourwork_subtitle: 'Real results from our cleaning projects',
 
     gallery_title: 'Gallery',
     gallery_subtitle: 'Impressions of our professional cleaning',
