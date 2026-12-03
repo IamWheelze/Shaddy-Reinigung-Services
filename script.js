@@ -244,7 +244,7 @@ const translations = {
     faq4_q: 'Was ist, wenn ich mit der Reinigung nicht zufrieden bin?',
     faq4_a: 'Ihre Zufriedenheit ist unsere Priorität. Wenn Sie mit irgendeinem Aspekt nicht zufrieden sind, kommen wir innerhalb von 24 Stunden kostenlos zurück und beheben das Problem.',
     faq5_q: 'Wie kann ich einen Termin stornieren?',
-    faq5_a: 'Sie können bis zu 24 Stunden vor dem Termin kostenlos stornieren. Kontaktieren Sie uns einfach per E-Mail oder WhatsApp. Kurzfristigere Stornierungen können eine Gebühr von 50% des Buchungswertes nach sich ziehen.',
+    faq5_a: 'Sie können Ihren Termin bis zu 24 Stunden vorher absagen oder verschieben. Kontaktieren Sie uns einfach per E-Mail oder WhatsApp.',
     faq6_q: 'Sind Sie versichert?',
     faq6_a: 'Ja, wir verfügen über eine vollständige Haftpflichtversicherung. Im unwahrscheinlichen Fall eines Schadens sind Sie vollständig abgesichert.',
 
@@ -443,7 +443,7 @@ const translations = {
     faq4_q: 'What if I\'m not satisfied with the cleaning?',
     faq4_a: 'Your satisfaction is our priority. If you\'re not happy with any aspect, we\'ll come back within 24 hours free of charge and fix the problem.',
     faq5_q: 'How can I cancel an appointment?',
-    faq5_a: 'You can cancel free of charge up to 24 hours before the appointment. Simply contact us via email or WhatsApp. Short-notice cancellations may incur a 50% booking fee.',
+    faq5_a: 'You can cancel or reschedule your appointment up to 24 hours in advance. Simply contact us via email or WhatsApp.',
     faq6_q: 'Are you insured?',
     faq6_a: 'Yes, we have comprehensive liability insurance. In the unlikely event of damage, you are fully covered.',
 
